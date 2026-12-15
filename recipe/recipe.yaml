@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: planetarypy
-  version: "0.84.1"
+  version: "0.85.0"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: df2d25e7754706d72ed4579612020e284b771eaba6845bfb9f01baae6620878a
+  sha256: 42e1bc79f4a78ce55b24f7e1c1671a72105f22091b8e437f6cf16a95e1ff405f
 
 build:
   noarch: python
